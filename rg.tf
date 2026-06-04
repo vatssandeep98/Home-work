@@ -4,4 +4,4 @@ resource "azurerm_resource_group" "rg" {
   location = "West Europe"
 }
 
-variable "rg-name" {}
+variable "rg-name" {} ## This is Yogendra 
